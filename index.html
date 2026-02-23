@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babcock Tech Week 2026 | Tethered — Connected Across Disciplines</title>
+    <meta name="description"
+        content="Babcock University's Flagship Technology Experience. March 22-29, 2026. Engaging 6,000+ students in innovation and talent discovery. Register now.">
+    <meta property="og:title" content="Babcock Tech Week 2026 — 2nd Edition">
+    <meta property="og:description"
+        content="A 7-day immersive innovation experience at Babcock University. Hackathons, keynotes, career fairs, exhibitions, and more.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts — Funnel Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="BTW logo.webp" alt="Babcock Tech Week" class="logo-img">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#agenda" class="nav-link">Agenda</a></li>
+                <li><a href="#speakers" class="nav-link">Speakers</a></li>
+                <li><a href="#sponsors" class="nav-link">Sponsors</a></li>
+                <li><a href="#register" class="nav-link nav-cta">Register Now</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#agenda" class="mobile-link">Agenda</a></li>
+            <li><a href="#speakers" class="mobile-link">Speakers</a></li>
+            <li><a href="#sponsors" class="mobile-link">Sponsors</a></li>
+            <li><a href="#register" class="mobile-link mobile-cta">Register Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Canvas Particle Background -->
+        <canvas id="particleCanvas" class="hero-canvas"></canvas>
+
+        <!-- Video Background (swap src with real video later) -->
+        <video class="hero-video" autoplay muted loop playsinline id="heroVideo">
+            <source src="" type="video/mp4">
+        </video>
+
+        <!-- Gradient Overlay -->
+        <div class="hero-overlay"></div>
+
+        <!-- Floating Accent Elements -->
+        <div class="hero-accents">
+            <div class="accent-ring accent-ring-1"></div>
+            <div class="accent-ring accent-ring-2"></div>
+            <div class="accent-line accent-line-1"></div>
+            <div class="accent-line accent-line-2"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="hero-badge reveal">
+                <span class="badge-dot"></span>
+                <span class="badge-text">2ND EDITION &bull; MARCH 22&ndash;29, 2026</span>
+            </div>
+
+            <h1 class="hero-title reveal">
+                <img src="BTW logo.webp" alt="Babcock Tech Week" class="hero-logo">
+                <span class="sr-only">Babcock Tech Week</span>
+            </h1>
+
+            <div class="hero-theme reveal">
+                <div class="theme-line"></div>
+                <p class="theme-text">&ldquo;Tethered&rdquo; &mdash; Connected Across Disciplines</p>
+                <div class="theme-line"></div>
+            </div>
+
+            <p class="hero-subtitle reveal">
+                Babcock University&rsquo;s Flagship Technology Experience.<br>
+                Engaging 6,000+ students in innovation and talent discovery.
+            </p>
+
+            <div class="hero-ctas reveal">
+                <a href="#register" class="btn btn-primary">
+                    <span class="btn-text">Register Now</span>
+                    <span class="btn-icon">&rarr;</span>
+                </a>
+                <a href="#sponsors" class="btn btn-ghost">
+                    <span class="btn-text">Become a Sponsor</span>
+                    <span class="btn-icon">&rarr;</span>
+                </a>
+            </div>
+
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <span class="stat-number" data-target="6000">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="7">0</span>
+                    <span class="stat-label">Days</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="30">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Speakers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Exhibitions</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator reveal">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Spacer for scroll testing -->
+    <section style="height: 200vh; background: #0a0a0f;"></section>
+
+    <!-- Countdown Footer -->
+    <footer class="countdown-footer" id="countdownFooter">
+        <div class="countdown-container">
+            <div class="countdown-label">Until Babcock Tech Week 2026</div>
+            <div class="countdown-timer" id="countdownTimer">
+                <div class="countdown-segment">
+                    <span class="countdown-number" id="countDays">00</span>
+                    <span class="countdown-unit">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-segment">
+                    <span class="countdown-number" id="countHours">00</span>
+                    <span class="countdown-unit">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-segment">
+                    <span class="countdown-number" id="countMinutes">00</span>
+                    <span class="countdown-unit">Min</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-segment">
+                    <span class="countdown-number" id="countSeconds">00</span>
+                    <span class="countdown-unit">Sec</span>
+                </div>
+            </div>
+            <a href="#register" class="countdown-cta">Register Now &rarr;</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
